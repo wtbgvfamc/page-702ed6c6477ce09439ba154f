@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "31190de6e2d8693abfca6fd0",
+  "owner": "wtbgvfamc",
+  "repo": "page-702ed6c6477ce09439ba154f",
+  "title": "小火箭节点",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "702ed6c6477ce09439ba154f",
+      "a": "萌喵加速(Nirvana)",
+      "b": "小火箭节点",
+      "entity": "萌喵加速(Nirvana)",
+      "brand": "小火箭节点",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bdf9e19b5d0a8ab2419ae3d9a713378b08727aa1b4ece2643d0d8b72b5f9ceb3",
+      "content": {
+        "primary_entity": "萌喵加速(Nirvana)",
+        "keyword1": "萌喵加速(Nirvana)",
+        "keyword2": "小火箭节点",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，在客户端内导入订阅地址并启用节点。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "挑选适合当前设备的套餐，完成订阅导入即可开始日常使用。",
+          "AI_CLOSING_TITLE": "选对套餐，轻松连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付或年付均可。基础版每月100GB流量，支持3台设备；旗舰版每月300GB流量，支持5台设备，含IPLC专线游戏加速优化；团队版每月1000GB流量，支持20台设备，适配企业定制路由。不同设备可搭配小火箭等常用客户端，导入订阅后即可使用。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与线路特性三个方向介绍套餐差异。",
+          "AI_FEATURES_TITLE": "套餐核心特点",
+          "AI_FEATURE_TEXT_1": "基础版100GB支持3台设备，旗舰版300GB支持5台设备，团队版1000GB支持20台设备，按需求选择。",
+          "AI_FEATURE_TEXT_2": "旗舰版含IPLC专线游戏加速优化，团队版提供VIP专属高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "流量与设备梯度",
+          "AI_FEATURE_TITLE_2": "线路与加速优化",
+          "AI_FEATURE_TEXT_3": "三档套餐均支持月付或年付，年付价格更实惠，订阅周期灵活适配不同使用节奏。",
+          "AI_FEATURE_TITLE_3": "灵活订阅周期",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端订阅配置的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "萌喵加速(Nirvana)提供基础版、旗舰版与团队版三档订阅，适配小火箭等常用客户端，按设备数量、流量需求与线路要求选择合适套餐。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备",
+          "AI_HIGHLIGHT_1": "基础版月付15元，100GB流量支持3台设备",
+          "AI_HIGHLIGHT_2": "旗舰版月付35元，IPLC专线游戏加速",
+          "AI_HIGHLIGHT_3": "团队版月付85元，支持20台设备",
+          "AI_PLANS_INTRO": "基础版适合3台设备以内轻度使用，旗舰版适合5台设备与流媒体游戏需求，团队版适合多设备高流量场景。年付更划算，可按预算与用量对比。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端兼容性，查看订阅导入方式。",
+          "AI_STEP_TEXT_3": "在对应客户端内按文档导入订阅地址，启用节点后即可连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "萌喵加速多档订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_ANSWER_1": "先看同时在线设备数量：3 台以内可选基础版，5 台左右考虑旗舰版，20 台规模适合团队版。再结合每月 100GB、300GB、1000GB 的流量档位决定。",
+          "AI_FAQ_QUESTION_2": "套餐是否支持按年付费？",
+          "AI_FAQ_ANSWER_2": "三档套餐均提供按年付费选项。基础版按年付 ¥150/年，旗舰版按年付 ¥350/年，团队版按年付 ¥850/年，可按使用周期选择月付或年付。",
+          "AI_FAQ_QUESTION_3": "一个账号能同时登录几台设备？",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出限制时，新设备可能无法同时保持连接。",
+          "AI_FAQ_QUESTION_4": "订阅导入后无法连接怎么办？",
+          "AI_FAQ_ANSWER_4": "先确认订阅地址是否完整复制，再检查客户端版本是否支持当前配置格式。若仍无法连接，可切换其他线路或节点后重试。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，适合对延迟敏感的游戏、直播和流媒体播放场景，同时在线设备上限为 5 台。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "87928dda99854bb68f64b536aebe5cff3d6a08a35375309bb6930f514c8adc66",
+    "sitemap.xml": "398809c6918afece2c9c4e41afe224a0c61cda074fa45a1bbdd9f2c1abcc3c00",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "16af2ea083b97aaa43321acbed78e20def277f997daa9a75d86f4ec325936d74"
+}
